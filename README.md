@@ -1,7 +1,7 @@
 # Modbus Instrument Simulator
 
 A multi-instrument **Modbus TCP device simulator** with a web control console and
-log replay. It simulates up to 5 generic water-quality analyzer instruments
+log replay. It simulates up to 5 generic multi-parameter measurement instruments
 (1 Modbus TCP server per instrument) so you can develop and test SCADA / host
 software **without any hardware**.
 

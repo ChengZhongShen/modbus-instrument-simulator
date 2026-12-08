@@ -4,7 +4,7 @@ Per-instrument state machine and data generation for the Modbus instrument simul
 Each InstrumentSim owns a register datastore (0-439 holding registers)
 and runs a measurement cycle in a background thread when commanded.
 
-The simulated device is a generic water-quality analyzer: the primary
+The simulated device is a generic multi-parameter measurement instrument: the primary
 measurement is a "concentration" value (mg/L), supported by a set of
 internal process floats (levels, rates, indexes, totals).
 """
