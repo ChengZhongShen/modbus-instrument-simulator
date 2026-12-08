@@ -1,0 +1,23 @@
+2026-01-02 14:00:00,000 Host software started (demo log, synthetically generated)
+2026-01-02 14:00:00,010 The protocal config:
+'SerialNo': 'unit2'
+'MeasureRange': 100
+'InstrumentID': 2
+'InspectorName': 'demo'
+2026-01-02 14:01:00,000 Starting ModeA 1
+2026-01-02 14:04:11,233 test_data:
+     CONC  LEVEL_A  LEVEL_B    RATE  INDEX_A  INDEX_B  TOTAL_A  TOTAL_B
+     0.01  0.1002     300     201      100   0.0500   0.2001     300
+2026-01-02 14:05:00,000 Starting ModeB 1
+2026-01-02 14:08:40,664 test_data:
+     CONC  LEVEL_A  LEVEL_B    RATE  INDEX_A  INDEX_B  TOTAL_A  TOTAL_B
+     9.98  0.2001     300     201      101   0.0502   0.2000     300
+2026-01-02 14:09:00,000 Starting ModeE 1
+2026-01-02 14:12:52,880 test_data:
+     CONC  LEVEL_A  LEVEL_B    RATE  INDEX_A  INDEX_B  TOTAL_A  TOTAL_B
+     4.01  0.1400     300     201      100   0.0499   0.2002     300
+2026-01-02 14:13:00,000 Starting ModeF 1
+2026-01-02 14:16:23,557 test_data:
+     CONC  LEVEL_A  LEVEL_B    RATE  INDEX_A  INDEX_B  TOTAL_A  TOTAL_B
+    15.97  0.2602     300     202      101   0.0500   0.2000     300
+2026-01-02 14:17:00,000 The Protocol Stopped

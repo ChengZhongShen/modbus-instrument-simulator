@@ -1,0 +1,47 @@
+2026-01-01 09:55:00,000 Host software started (demo log, synthetically generated)
+2026-01-01 09:55:00,010 The protocal config:
+'SerialNo': 'unit1'
+'MeasureRange': 100
+'InstrumentID': 1
+'InspectorName': 'demo'
+2026-01-01 10:00:00,000 Starting CalA 1
+2026-01-01 10:03:12,340 test_data:
+     CONC  LEVEL_A  LEVEL_B    RATE  INDEX_A  INDEX_B  TOTAL_A  TOTAL_B
+     0.02  0.1001     300     201      101   0.1001   0.2002     300
+2026-01-01 10:04:00,000 Starting ModeA 1
+2026-01-01 10:08:21,105 test_data:
+     CONC  LEVEL_A  LEVEL_B    RATE  INDEX_A  INDEX_B  TOTAL_A  TOTAL_B
+     0.01  0.0999     300     201      100   0.0501   0.2000     300
+2026-01-01 10:09:00,000 Starting ModeB 1
+2026-01-01 10:13:18,552 test_data:
+     CONC  LEVEL_A  LEVEL_B    RATE  INDEX_A  INDEX_B  TOTAL_A  TOTAL_B
+    10.03  0.2002     300     202      101   0.0500   0.2001     300
+2026-01-01 10:14:00,000 Starting ModeC 1
+2026-01-01 10:18:09,871 test_data:
+     CONC  LEVEL_A  LEVEL_B    RATE  INDEX_A  INDEX_B  TOTAL_A  TOTAL_B
+    10.01  0.1998     300     201      100   0.0499   0.1999     300
+2026-01-01 10:19:00,000 Starting ModeD 1
+2026-01-01 10:22:44,019 Instrument HardWare error
+2026-01-01 10:23:00,000 Starting ModeE 1
+2026-01-01 10:27:15,630 test_data:
+     CONC  LEVEL_A  LEVEL_B    RATE  INDEX_A  INDEX_B  TOTAL_A  TOTAL_B
+     4.02  0.1401     300     201      100   0.0502   0.2003     300
+2026-01-01 10:28:00,000 Starting ModeF 1
+2026-01-01 10:31:58,744 test_data:
+     CONC  LEVEL_A  LEVEL_B    RATE  INDEX_A  INDEX_B  TOTAL_A  TOTAL_B
+    16.05  0.2599     300     202      101   0.0500   0.2000     300
+2026-01-01 10:33:00,000 Starting ModeG 1
+2026-01-01 10:36:02,210 Instrument Status Error
+2026-01-01 10:37:00,000 The Protocol Stopped
+2026-01-01 11:00:00,000 Starting CalB 1
+2026-01-01 11:03:20,118 test_data:
+     CONC  LEVEL_A  LEVEL_B    RATE  INDEX_A  INDEX_B  TOTAL_A  TOTAL_B
+     0.03  0.2001     300     201      100   0.0501   0.2001     300
+2026-01-01 11:04:00,000 Starting ModeA 2
+2026-01-01 11:08:05,402 test_data:
+     CONC  LEVEL_A  LEVEL_B    RATE  INDEX_A  INDEX_B  TOTAL_A  TOTAL_B
+     0.00  0.1000     300     201      101   0.0500   0.2002     300
+2026-01-01 11:09:00,000 Starting ModeB 2
+2026-01-01 11:13:31,907 test_data:
+     CONC  LEVEL_A  LEVEL_B    RATE  INDEX_A  INDEX_B  TOTAL_A  TOTAL_B
+    10.02  0.2000     300     201      100   0.0501   0.2000     300

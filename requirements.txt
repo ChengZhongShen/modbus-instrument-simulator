@@ -1,0 +1,2 @@
+flask
+pymodbus==2.2.0
