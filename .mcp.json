@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "modbus-simulator": {
+      "type": "stdio",
+      "command": "python",
+      "args": [
+        "mcp_server.py"
+      ],
+      "env": {}
+    }
+  }
+}

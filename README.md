@@ -149,6 +149,53 @@ Synthetic example logs are provided in `examples/logs/` (`unit1-20260101.txt`,
 `unit2-20260102.txt`). The file browser and `/api/replay/load` endpoint are
 restricted to this directory.
 
+## MCP server (for AI agents)
+
+`mcp_server.py` exposes a running simulator to AI agents over the
+[Model Context Protocol](https://modelcontextprotocol.io) — so an agent can
+develop/debug host software against the virtual instruments without writing
+any scaffolding itself. It is the companion piece to the instrument-drivers
+library: drivers can be tested by an agent through the same Modbus path a
+real host uses.
+
+Two planes, 18 tools:
+
+- **Data plane** (raw Modbus TCP, ports 502-506, unit 11 — same path a real
+  host/driver takes): `read_registers` (raw or 32-bit big-endian float
+  decode), `read_measurement` (all named registers decoded into a friendly
+  dict), `write_registers`, `send_command` (measurement/calibration cycles),
+  `get_register_map` (register reference)
+- **Control plane** (web console REST API): `simulator_status`, `set_params`,
+  `set_active_count`, `set_cycle_duration`, `force_standby`, and fault
+  injection — `inject_fault_errors`, `simulate_timeout` (drops all Modbus
+  writes so clients see timeouts), `trigger_fail` (out-of-spec data) — plus
+  the replay toolset (`list_replay_logs`, `load_replay_log`, `start_replay`,
+  `stop_replay`, `replay_status`)
+
+### Run it
+
+```bash
+pip install -r requirements.txt   # mcp>=2.0 only needed for this
+python app.py                     # simulator must be running first
+python mcp_server.py              # MCP server over stdio
+```
+
+Configuration (env vars, all optional): `SIM_WEB_URL`
+(default `http://localhost:5001`), `SIM_MODBUS_HOST` (default `localhost`),
+`SIM_BASE_PORT` (default `502`), `SIM_MODBUS_UNIT` (default `11`).
+
+Register with Claude Code:
+
+```bash
+claude mcp add modbus-simulator -- python /path/to/mcp_server.py
+```
+
+Typical agent workflow: `simulator_status` → `get_register_map` →
+`send_command("blank")` → `read_measurement` while the cycle runs →
+`inject_fault_errors` / `simulate_timeout` to test driver error handling →
+`list_replay_logs` / `load_replay_log` / `start_replay` to replay a recorded
+run.
+
 ## Testing
 
 ```bash
@@ -156,6 +203,10 @@ pip install pytest
 pytest tests/ -v            # full suite (includes ~12 slow tests, several minutes)
 pytest tests/ -v -m "not slow"   # fast subset only
 ```
+
+`tests/test_mcp_server.py` starts a real Flask HTTP server and a real Modbus
+TCP server on test ports and calls the MCP tool functions directly over both
+transports.
 
 ## Known limitations
 
