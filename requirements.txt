@@ -1,3 +1,5 @@
 flask
+# WARNING: this project uses the pymodbus 2.x API. pymodbus 3.x is a breaking
+# rewrite and will NOT work here — keep this pin, ideally in a dedicated venv.
 pymodbus==2.2.0
 mcp>=2.0          # only needed for the MCP server (mcp_server.py)

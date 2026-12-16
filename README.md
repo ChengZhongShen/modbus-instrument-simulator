@@ -1,5 +1,12 @@
 # Modbus Instrument Simulator
 
+> [!IMPORTANT]
+> **Requires pymodbus 2.x** (`pymodbus==2.2.0`, pinned in `requirements.txt`).
+> pymodbus 3.x is a breaking rewrite with an incompatible API, and the popular
+> `pip install pymodbus` today gives you 3.x — so put this project in its own
+> virtualenv and install from `requirements.txt`, or the import will fail.
+> A pymodbus 3.x port is planned.
+
 A multi-instrument **Modbus TCP device simulator** with a web control console and
 log replay. It simulates up to 5 generic multi-parameter measurement instruments
 (1 Modbus TCP server per instrument) so you can develop and test SCADA / host
